@@ -1,0 +1,5 @@
+# The host half serves the normalized pricing snapshot; the browser half
+# registers the "pricing" entry of the conversation.view slot.
+- insert:
+    - id: deepseek-pricing
+      name: dsh-deepseek-pricing
